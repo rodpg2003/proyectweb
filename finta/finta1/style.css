@@ -1,0 +1,12 @@
+.chflex{
+    display:flex;
+}
+.nn{
+    display: grid;
+}
+.nn>*{
+    margin:0.5rem 0;
+}
+.nn>input{
+    width:20%;
+}
